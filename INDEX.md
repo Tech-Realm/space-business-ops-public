@@ -3,6 +3,20 @@
 
 Space `business-ops-public` · category business · visibility public-approved · owner waleed
 
+## business
+
+### business-ops-toolkit 1.0.0
+
+4 small business ops tools in one pack, each with its own spec, fixture and check: inventory-valuation, purchase-orders-from-reorder-points, quotation-generator, supplier-comparison.
+
+Goal: Pick the tool for the job, read its own spec, run it from its folder.
+
+- path: `business-ops-toolkit/`
+- keys: none
+- tools: python3
+- tested with: claude-fable-5-2
+- checks: L1 executed · 4/4 via local · reliability 1/1
+
 ## business-ops
 
 ### cash-flow-forecast-13-week 1.0.0
@@ -12,54 +26,6 @@ build a 13-week cash flow forecast and flag the first week cash goes below a flo
 Goal: Build a 13-week cash flow forecast and flag the first week cash goes below a floor.
 
 - path: `cash-flow-forecast-13-week/`
-- keys: none
-- tools: python3
-- tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
-
-### inventory-valuation 1.0.0
-
-value inventory and cost of goods sold with FIFO and weighted-average methods
-
-Goal: Value inventory and cost of goods sold with FIFO and weighted-average methods.
-
-- path: `inventory-valuation/`
-- keys: none
-- tools: python3
-- tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
-
-### purchase-orders-from-reorder-points 1.0.0
-
-create purchase orders per supplier for every item at or below its reorder point
-
-Goal: Create purchase orders per supplier for every item at or below its reorder point.
-
-- path: `purchase-orders-from-reorder-points/`
-- keys: none
-- tools: python3
-- tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
-
-### quotation-generator 1.0.0
-
-produce a customer quotation with line totals, discount, tax and a validity date
-
-Goal: Produce a customer quotation with line totals, discount, tax and a validity date.
-
-- path: `quotation-generator/`
-- keys: none
-- tools: python3
-- tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
-
-### supplier-comparison 1.0.0
-
-rank suppliers with a weighted scoring matrix (price, quality, delivery, terms)
-
-Goal: Rank suppliers with a weighted scoring matrix (price, quality, delivery, terms).
-
-- path: `supplier-comparison/`
 - keys: none
 - tools: python3
 - tested with: claude-opus-4

@@ -1,0 +1,7 @@
+checks:
+  - {"name": "inventory-valuation.valuation-fixture", "run": "cd tools/inventory-valuation && { python3 code/valuation.py outcome/fixtures/mv.csv ; }", "expect_regex": "FIFO ending 54\\.00 cogs 106\\.00\\nWAVG ending 47\\.38 cogs 112\\.62"}
+  - {"name": "purchase-orders-from-reorder-points.reorder-fixture", "run": "cd tools/purchase-orders-from-reorder-points && { python3 code/reorder.py outcome/fixtures/inv.csv ; }", "expect_regex": "PO North: A x35 = 87\\.50\\nPO South: C x12, D x6 = 144\\.00\\npurchase_orders 2"}
+  - {"name": "quotation-generator.quote-fixture", "run": "cd tools/quotation-generator && { python3 code/quote.py outcome/fixtures/items.csv --customer Example --discount 10 --tax 17 --date 2026-12-04 ; }", "expect_regex": "Valid until: 2026-12-18[\\s\\S]*Subtotal: 1120\\.00\\nDiscount: 112\\.00\\nTax: 171\\.36\\nTOTAL: 1179\\.36"}
+  - {"name": "supplier-comparison.score-fixture", "run": "cd tools/supplier-comparison && { python3 code/score.py outcome/fixtures/w.json outcome/fixtures/s.csv ; }", "expect_regex": "1\\. South 3\\.70\\n2\\. North 3\\.70|1\\. North 3\\.70\\n2\\. South 3\\.70"}
+rubric:
+  - "Each tool's result is correct on a file of your own."

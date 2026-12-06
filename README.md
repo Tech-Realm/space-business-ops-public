@@ -5,15 +5,17 @@
 <!-- lp:generated:start -->
 ## Packs
 
+### business
+
+| Pack | Version | Summary | Keys (env names) | Checks |
+|---|---|---|---|---|
+| [business-ops-toolkit](business-ops-toolkit/) | 1.0.0 | 4 small business ops tools in one pack, each with its own spec, fixture and check: inventory-valuation, purchase-orders-from-reorder-points, quotation-generator, supplier-comparison. | - | L1 executed · 4/4 via local · reliability 1/1 |
+
 ### business-ops
 
 | Pack | Version | Summary | Keys (env names) | Checks |
 |---|---|---|---|---|
 | [cash-flow-forecast-13-week](cash-flow-forecast-13-week/) | 1.0.0 | build a 13-week cash flow forecast and flag the first week cash goes below a floor | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
-| [inventory-valuation](inventory-valuation/) | 1.0.0 | value inventory and cost of goods sold with FIFO and weighted-average methods | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
-| [purchase-orders-from-reorder-points](purchase-orders-from-reorder-points/) | 1.0.0 | create purchase orders per supplier for every item at or below its reorder point | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
-| [quotation-generator](quotation-generator/) | 1.0.0 | produce a customer quotation with line totals, discount, tax and a validity date | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
-| [supplier-comparison](supplier-comparison/) | 1.0.0 | rank suppliers with a weighted scoring matrix (price, quality, delivery, terms) | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
 | [weekly-kpi-report](weekly-kpi-report/) | 1.0.0 | turn a sales CSV into a weekly KPI report (revenue, orders, average order value, week-over-week change) | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
 
 Keys this space uses (names only; values stay in each user's vault): none
