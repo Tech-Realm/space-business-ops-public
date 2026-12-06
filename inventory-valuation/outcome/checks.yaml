@@ -1,0 +1,4 @@
+checks:
+  - name: valuation-fixture
+    run: "python3 code/valuation.py outcome/fixtures/mv.csv"
+    expect_regex: "FIFO ending 54\\.00 cogs 106\\.00\\nWAVG ending 47\\.38 cogs 112\\.62"

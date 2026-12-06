@@ -1,0 +1,9 @@
+id: business-ops-public
+title: "Business ops (public packs)"
+category: business
+category_title: "Business"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the business-ops space: 6 complete public packs."
+license: MIT
+env: []

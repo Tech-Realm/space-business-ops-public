@@ -1,0 +1,4 @@
+checks:
+  - name: reorder-fixture
+    run: "python3 code/reorder.py outcome/fixtures/inv.csv"
+    expect_regex: "PO North: A x35 = 87\\.50\\nPO South: C x12, D x6 = 144\\.00\\npurchase_orders 2"

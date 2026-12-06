@@ -1,0 +1,31 @@
+name: purchase-orders-from-reorder-points
+version: 1.0.0
+category: business-ops
+summary: "create purchase orders per supplier for every item at or below its reorder point"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own code and spec, written from public documentation and standard practice"
+status: tested
+level: L2
+public_candidate: true
+outcome_id: replenishment-purchase-orders
+outcome: "create purchase orders per supplier for every item at or below its reorder point"
+inputs: "inventory CSV (sku,on_hand,reorder_point,order_up_to,supplier,unit_cost)"
+tools: [python3]
+compute: own
+domain_knowledge: "min/max replenishment: order (order_up_to - on_hand) when on_hand <= reorder point"
+verification: L2
+evidence: "outcome/results.json (run r_b9f4763f8b, route python-stdlib, 2026-12-04; 1 checks passed)"
+reliability: "3/3"
+cost: "measured: ~0.04s local compute per run, API $0 (free route python-stdlib)"
+compatibility: "macOS, Linux, Windows; Python 3.9+ stdlib only"
+routes:
+  - id: python-stdlib
+    cost: free
+    run: python3 code/reorder.py --help
+    needs: {tools: [python3]}
+    description: "our stdlib script on any machine with Python 3.9+"
+paid_required: false
+own_route: python-stdlib
+authored_by: agent:content

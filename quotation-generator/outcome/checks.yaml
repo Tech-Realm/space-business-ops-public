@@ -1,0 +1,4 @@
+checks:
+  - name: quote-fixture
+    run: "python3 code/quote.py outcome/fixtures/items.csv --customer Example --discount 10 --tax 17 --date 2026-12-04"
+    expect_regex: "Valid until: 2026-12-18[\\s\\S]*Subtotal: 1120\\.00\\nDiscount: 112\\.00\\nTax: 171\\.36\\nTOTAL: 1179\\.36"

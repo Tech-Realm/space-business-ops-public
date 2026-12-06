@@ -1,0 +1,4 @@
+checks:
+  - name: kpi-fixture
+    run: "python3 code/kpi.py outcome/fixtures/o.csv"
+    expect_regex: "\\| 2026-W48 \\| 160\\.00 \\| 2 \\| 80\\.00 \\|  \\|\\n\\| 2026-W49 \\| 240\\.00 \\| 3 \\| 80\\.00 \\| \\+50\\.0% \\|"

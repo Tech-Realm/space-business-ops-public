@@ -1,0 +1,5 @@
+sku,on_hand,reorder_point,order_up_to,supplier,unit_cost
+A,5,10,40,North,2.5
+B,50,10,40,North,1
+C,0,3,12,South,10
+D,3,3,9,South,4

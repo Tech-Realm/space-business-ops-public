@@ -1,0 +1,4 @@
+checks:
+  - name: cashflow-fixture
+    run: "python3 code/cashflow.py outcome/fixtures/f.csv --opening 3000 --floor 1000"
+    expect_regex: "week  1 net    700\\.00 closing   3700\\.00[\\s\\S]*first_week_below_floor 4"

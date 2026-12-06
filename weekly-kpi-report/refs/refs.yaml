@@ -1,0 +1,3 @@
+refs:
+  - url: "https://docs.python.org/3/library/datetime.html#datetime.date.isocalendar"
+    rights: "public documentation, linked not copied"
